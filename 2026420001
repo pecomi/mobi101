@@ -1,0 +1,8 @@
+$ cd ~ # NOT inside your Ex1 folder
+$ git clone https://github.com/<github-id>/mobi101.git
+$ cd mobi101
+$ git switch -c add-<2026420001  >
+$ echo "Hi, I'm <이강룡> (<2026420001>)." > students/<2026420001>.md
+$ git add .
+$ git commit -m "Add <2026420001>"
+$ git push -u origin add-<2026420001>
